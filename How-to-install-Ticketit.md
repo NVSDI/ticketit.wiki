@@ -30,4 +30,4 @@ Ticketit is an install-able package for Laravel, therefor it has some dependents
 ```
 
 
-**After publishing the config file config/ticketit.php , edit it for your settings.**
+**After publishing the config file config/ticketit.php , [edit it for your settings](https://github.com/thekordy/ticketit/wiki/Ticketit-initial-configuration#2-configuring-the-ticketit-config-file-located-at-configticketitphp).**
