@@ -1,0 +1,45 @@
+Initial configuration is mandatory for Ticketit to work, and it is divided into two sections:
+
+1. Configuring the master view file 
+2. Configuring the Ticketit config file (located at config/ticketit.php)
+
+
+***
+## 1. Configuring the master view
+Ticketit views system is developed to integrate with the current project master view (Ticketit uses [Bootstrap framwork](http://getbootstrap.com)).
+The master view file is the main view file that is using "yield" to call header, content, footer sections. It should be located at resources/views (ex. resources/views/app.blade.php), open it and make sure it yields for page, content, and footer.
+
+@yield('page')  Page section for passing the current page title
+```blade
+<header> ...
+<title>My website - @yield('page')</title>
+</header>
+```
+@yield('content')  Content section for the content
+```blade
+<body> ...
+@yield('content')
+...
+</body>
+```
+
+@yield('footer')  Footer section for passing the jquery scripts, so make sure it is called after you call the jquery
+```blade
+<body> ...
+@yield('content')
+...
+<script src="/js/jquery.min.js"></script>
+..
+@yield('footer')
+</body>
+```
+
+## 2. Configuring the Ticketit config file (located at config/ticketit.php)
+This is step is mandatory for Ticketit to work, here are the settings available in the config file:
+
+* **main_route** : Where to load the ticket system (ex. if main_route is 'tickets' then the Ticketit will be loaded at http://url/tickets)
+* **admin_route** : Where to load the ticket administration dashboard (ex. if admin_route is 'tickets-admin' then the administration dashboard will be loaded at http://url/tickets-admin)
+* **master_template** : The master blade template to be extended (ex. master_template is 'master' if the master template file is resources/views/master.blade.php)
+* **default_status_id** : The default status for new created tickets, so let's say you created status 'Pending' and you want it to be the default status for any new ticket, then add its record id here
+* **admin_ids** : Array of users ids who you want to grant access to admin dashboard
+* **paginate_items** : How many items listed per page
