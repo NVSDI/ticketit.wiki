@@ -23,11 +23,3 @@ Ticketit is an install-able package for Laravel, therefor it has some dependents
 ```php
 	php artisan migrate --path=vendor/kordy/ticketit/src/Migrations
 ```
-
-4) Publish the config file (It will generate new file at `config/ticketit.php`) and edit necessary lines
-```shell
-	php artisan vendor:publish --provider="Kordy\Ticketit\TicketitServiceProvider" --tag="config"
-```
-
-
-**After publishing the config file config/ticketit.php , [edit it for your settings](https://github.com/thekordy/ticketit/wiki/Ticketit-initial-configuration#2-configuring-the-ticketit-config-file-located-at-configticketitphp).**
