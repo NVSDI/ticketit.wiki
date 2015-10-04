@@ -45,7 +45,7 @@ Publish the config file (It will generate new file at `config/ticketit.php`) wit
 	php artisan vendor:publish --provider="Kordy\Ticketit\TicketitServiceProvider" --tag="config"
 ```
 
-This is step is mandatory for Ticketit to work, here are the settings available in the config file:
+This step is optional only if you want to customize the settings, here are the settings available in the config file:
 
 * **main_route** : Where to load the ticket system (ex. if main_route is 'tickets' then the Ticketit will be loaded at http://url/tickets)
 * **admin_route** : Where to load the ticket administration dashboard (ex. if admin_route is 'tickets-admin' then the administration dashboard will be loaded at http://url/tickets-admin)
