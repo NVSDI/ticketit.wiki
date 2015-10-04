@@ -1,7 +1,8 @@
 # Welcome to the Ticketit wiki!
 
-## v0.0.7 & v0.1.0 Wiki:
+## v0.1.0 Wiki:
 
-1. [How to install Ticketit v0.7.0 and v0.1.0](https://github.com/thekordy/ticketit/wiki/How-to-install-Ticketit)
-2. [Ticketit initial configuration v0.7.0 (master view and config file)](https://github.com/thekordy/ticketit/wiki/Ticketit-initial-configuration)
-3. [How to update Ticketit v0.7.0](https://github.com/thekordy/ticketit/wiki/How-to-update-Ticketit)
+1. [How to install Ticketit](https://github.com/thekordy/ticketit/wiki/How-to-install-Ticketit)
+2. [Ticketit initial configuration (master view and config file)](https://github.com/thekordy/ticketit/wiki/Ticketit-initial-configuration)
+3. [How to update Ticketit](https://github.com/thekordy/ticketit/wiki/How-to-update-Ticketit)
+4. [v0.1.0 Features](https://github.com/thekordy/ticketit/wiki/v0.1.0-features)
