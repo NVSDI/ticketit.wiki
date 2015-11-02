@@ -1,5 +1,10 @@
 # Welcome to the Ticketit wiki!
 
+## v0.2.0 Wiki:
+1. [v0.2.0 Features and screen shots](https://github.com/thekordy/ticketit/wiki/v0.2.0-Features)
+2. [Integrating Ticketit with your site template](https://github.com/thekordy/ticketit/wiki/Integrating-Ticketit-views-with-your-project-template)
+3. [Ticketit configurations parameters](https://github.com/thekordy/ticketit/wiki/Ticketit-settings-parameters)
+
 ## v0.1.0 Wiki:
 
 1. [How to install Ticketit](https://github.com/thekordy/ticketit/wiki/How-to-install-Ticketit)
