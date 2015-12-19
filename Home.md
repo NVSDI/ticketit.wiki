@@ -1,7 +1,10 @@
 # Welcome to the Ticketit wiki!
 
+## v1.0 Wiki:
+1. [v1.0 planned features](https://github.com/thekordy/ticketit/wiki/v1.0-Features)
+
 ## v0.2.2 Wiki:
-1. [Planned changes in the code](https://github.com/thekordy/ticketit/wiki/v0.2.2-changes)
+1. [Changes in the code](https://github.com/thekordy/ticketit/wiki/v0.2.2-changes)
 
 ## v0.2.1 Wiki:
 1. [v0.2.1 Features and screen shots](https://github.com/thekordy/ticketit/wiki/v0.2.1-Features)
