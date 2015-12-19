@@ -1,4 +1,5 @@
 It is too simple to generate demo content using the `\Kordy\Ticketit\Seeds\TicketitTableSeeder` class:
+
 1. Demo agents accounts
 2. Demo users accounts
 3. Demo categories, statuses, and priorities
