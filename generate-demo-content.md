@@ -10,7 +10,7 @@ Route::get('/demo', function () {
 
     $demo_seeder = new \Kordy\Ticketit\Seeds\TicketitTableSeeder;
     $demo_seeder->email_domain = '@example.com'; // the email domain name for demo accounts. Ex. user1@example.com
-    $demo_seeder->agents_qty = 6; // number of demo agents accounts
+    $demo_seeder->agents_qty = 3; // number of demo agents accounts
     $demo_seeder->agents_per_category = 2; // number of demo agents per category (must be lower than $agents_qty)
     $demo_seeder->users_qty = 10; // number of demo users accounts
     $demo_seeder->tickets_per_user_min = 1; // Minimum number of generated tickets per user
