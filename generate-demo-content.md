@@ -5,6 +5,13 @@ It is too simple to generate demo content using the `\Kordy\Ticketit\Seeds\Ticke
 3. Demo categories, statuses, and priorities
 4. Demo tickets
 
+Using the artisan command to generate demo with default options:
+```shell
+php artisan db:seed --class="Kordy\Ticketit\Seeds\TicketitTableSeeder"
+```
+
+or to customize options, add new route, customize options as needed, visit the route URL:
+
 ```php
 Route::get('/demo', function () {
 
