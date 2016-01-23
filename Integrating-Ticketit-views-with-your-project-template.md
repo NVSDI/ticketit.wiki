@@ -5,9 +5,9 @@ The master view file is the main view file that is using "yield" to call header,
 
 @yield('page')  Page section for passing the current page title
 ```blade
-<header> ...
+<head> ...
 <title>My website - @yield('page')</title>
-</header>
+</head>
 ```
 @yield('content')  Content section for the content
 ```blade
