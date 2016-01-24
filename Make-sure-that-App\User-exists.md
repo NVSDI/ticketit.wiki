@@ -1,6 +1,6 @@
 If you follow a different directory/namespace structure than the standard, make sure that a User class under App namespace exists.
 
-For example if your User model is stored in app/Models/User.php then create a file app/User.php with the following content:
+For example if your User model is stored in app/Models/User.php then create file app/User.php with the following content:
 
 ```
 <?php
