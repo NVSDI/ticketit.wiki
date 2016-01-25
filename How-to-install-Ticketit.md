@@ -6,6 +6,7 @@ Ticketit is an install-able package for Laravel, therefor it has some dependents
 2. [Users table](http://laravel.com/docs/5.1/authentication)
 3. [LaravelCollective HTML](http://laravelcollective.com/docs/5.1/html#installation)
 4. [Laravel email configuration](http://laravel.com/docs/5.1/mail#sending-mail)
+5. [Check if App\User exists](https://github.com/thekordy/ticketit/wiki/Make-sure-that-App%5CUser-exists)
 
 **Installing Ticketit using [composer](https://getcomposer.org/doc/00-intro.md):**
 
