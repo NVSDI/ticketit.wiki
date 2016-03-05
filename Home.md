@@ -7,9 +7,10 @@
 ## v0.2 Wiki:
 1. [v0.2 Features and screen shots](https://github.com/thekordy/ticketit/wiki/v0.2-Features)
 2. [Integrating Ticketit with your site template](https://github.com/thekordy/ticketit/wiki/Integrating-Ticketit-views-with-your-project-template)
-3. [Ticketit configurations parameters](https://github.com/thekordy/ticketit/wiki/Ticketit-settings-parameters)
-4. [Generating demo content](https://github.com/thekordy/ticketit/wiki/generate-demo-content)
-5. [Changes in the code 0.2.2+](https://github.com/thekordy/ticketit/wiki/v0.2.2-changes)
+3. [Ticketit Admin panel](https://github.com/thekordy/ticketit/wiki/Admin-panel)
+4. [Ticketit configurations parameters](https://github.com/thekordy/ticketit/wiki/Ticketit-settings-parameters)
+5. [Generating demo content](https://github.com/thekordy/ticketit/wiki/generate-demo-content)
+6. [Changes in the code 0.2.2+](https://github.com/thekordy/ticketit/wiki/v0.2.2-changes)
 
 ## v0.1.0 Wiki:
 
