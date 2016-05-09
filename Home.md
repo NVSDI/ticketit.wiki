@@ -1,4 +1,4 @@
-# Welcome to the Ticketit wiki!
+# Welcome to the nvTRAC wiki!
 
 ## v1.0 Wiki:
 1. [v1.0 planned features](https://github.com/thekordy/ticketit/wiki/v1.0-Features)
